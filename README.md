@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Animated Pixel Wings (from assets/pixel-wings.svg) -->
-  <img src="./assets/pixel-wings.svg" width="180" alt="Animated Pixel Wings" />
+<img src="./wings.gif" width="200" alt="Pixel Wings" />
 
   <!-- Animated Pixel-Font Typing Header -->
   <br/>
