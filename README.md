@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- Animated Pixel Wings (from assets/pixel-wings.svg) -->
-<img src="./wings" width="200" alt="Pixel Wings" />
+  <!-- Animated Pixel Wings -->
+  <img src="./wings" width="200" alt="Pixel Wings" />
 
   <!-- Animated Pixel-Font Typing Header -->
   <br/>
@@ -49,19 +49,9 @@
 
 ---
 
-## 📊 Save File (GitHub Stats)
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Alisterwastaken&show_icons=true&theme=radical&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alisterwastaken&layout=compact&theme=radical&hide_border=true" />
-</div>
-
----
-
 ## 📫 Connect
 
 <p>
   <a href="https://github.com/Alisterwastaken"><img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:pereiraalister04@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
